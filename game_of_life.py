@@ -1,3 +1,10 @@
+"""
+Author: David Gonzalez-Velez
+Game of Life with Python
+
+TODO: Print Game of life with curses to center the game and ommit line width
+"""
+
 import curses
 import random
 from pprint import pprint
